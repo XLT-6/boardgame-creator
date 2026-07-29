@@ -1,0 +1,2 @@
+id,name,type,count,trigger,cost,effect,restriction,public_information,notes,status
+C001,示例卡,行动,1,你的行动阶段,1枚筹码,选择一名玩家并与其交换1张手牌,每轮最多一次,名称与类型公开,替换为实际内容,draft

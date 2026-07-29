@@ -1,0 +1,4 @@
+interface:
+  display_name: "桌游创作"
+  short_description: "从模糊灵感到纸面原型、规则审查、试玩与朋友介绍材料"
+  default_prompt: "使用 $boardgame-creator，把我的桌游想法整理成可试玩原型，并控制关键决策轮数。"
